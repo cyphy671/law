@@ -1,11 +1,11 @@
 ---
-ID: AI104334_16
+ID: AI104334_17
 code: 104334
 cause code: 22403
 title: Об оперативно-розыскной деятельности
 requisite: Закон Республики Казахстан от 15 сентябpя 1994 года № 154-XIII
-date: 2004-12-28
-link: https://zan.gov.kz/client/#!/doc/104334/kaz/28.12.2004
+date: 2004-12-29
+link: https://zan.gov.kz/client/#!/doc/104334/kaz/29.12.2004
 ---
 
 
