@@ -1,11 +1,11 @@
 ---
-ID: AI104325_78
+ID: AI104325_80
 code: 104325
-cause code: 50410
+cause code: 41972
 title: О банках и банковской деятельности в Республике Казахстан
 requisite: Закон Республики Казахстан от 31 августа 1995 года № 2444
-date: 2009-12-30
-link: https://zan.gov.kz/client/#!/doc/104325/rus/30.12.2009
+date: 2010-01-01
+link: https://zan.gov.kz/client/#!/doc/104325/rus/01.01.2010
 ---
 
 
