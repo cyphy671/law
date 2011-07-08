@@ -1,11 +1,11 @@
 ---
-ID: AI20519_26
+ID: AI20519_28
 code: 20519
-cause code: 59629
+cause code: 56570
 title: О внутреннем водном транспорте
 requisite: Закон Республики Казахстан от 6 июля 2004 года N 574
-date: 2011-07-05
-link: https://zan.gov.kz/client/#!/doc/20519/kaz/05.07.2011
+date: 2011-07-08
+link: https://zan.gov.kz/client/#!/doc/20519/kaz/08.07.2011
 ---
 
 1-тарау . Жалпы ережелер
