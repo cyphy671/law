@@ -1,11 +1,11 @@
 ---
-ID: AI879_129
+ID: AI879_131
 code: 879
-cause code: 60048
+cause code: 57224
 title: ГРАЖДАНСКИЙ КОДЕКС РЕСПУБЛИКИ КАЗАХСТАН (ОБЩАЯ ЧАСТЬ)
 requisite: Кодекс Республики Казахстан от 27 декабря 1994 года № 268-XIII
-date: 2011-07-22
-link: https://zan.gov.kz/client/#!/doc/879/kaz/22.07.2011
+date: 2011-08-05
+link: https://zan.gov.kz/client/#!/doc/879/kaz/05.08.2011
 ---
 
 Жалпы бөлім
