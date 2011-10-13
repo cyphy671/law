@@ -1,11 +1,11 @@
 ---
-ID: AI12890_31
+ID: AI12890_33
 code: 12890
-cause code: 60829
+cause code: 59629
 title: О правах ребенка в Республике Казахстан
 requisite: Закон Республики Казахстан от 8 августа 2002 года № 345
-date: 2011-10-11
-link: https://zan.gov.kz/client/#!/doc/12890/rus/11.10.2011
+date: 2011-10-13
+link: https://zan.gov.kz/client/#!/doc/12890/rus/13.10.2011
 ---
 
 
