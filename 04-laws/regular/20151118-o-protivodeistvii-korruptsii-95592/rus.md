@@ -1,11 +1,11 @@
 ---
-ID: 95592_446807
+ID: 95592_475759
 code: 95592
-cause code: 133004
+cause code: 144591
 title: О противодействии коррупции
 requisite: Закон Республики Казахстан от 18 ноября 2015 года № 410-V ЗРК
-date: 2020-01-01
-link: https://zan.gov.kz/client/#!/doc/95592/rus/01.01.2020
+date: 2020-07-03
+link: https://zan.gov.kz/client/#!/doc/95592/rus/03.07.2020
 ---
 
 
