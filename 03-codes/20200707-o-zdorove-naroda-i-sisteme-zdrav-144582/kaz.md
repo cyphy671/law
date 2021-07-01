@@ -1,11 +1,11 @@
 ---
-ID: 144582_528820
+ID: 144582_529195
 code: 144582
-cause code: 156584
+cause code: 144582
 title: О ЗДОРОВЬЕ НАРОДА И СИСТЕМЕ ЗДРАВООХРАНЕНИЯ
 requisite: Кодекс Республики Казахстан от 7 июля 2020 года № 360-VI ЗРК
-date: 2021-06-24
-link: https://zan.gov.kz/client/#!/doc/144582/kaz/24.06.2021
+date: 2021-07-01
+link: https://zan.gov.kz/client/#!/doc/144582/kaz/01.07.2021
 ---
 
 
