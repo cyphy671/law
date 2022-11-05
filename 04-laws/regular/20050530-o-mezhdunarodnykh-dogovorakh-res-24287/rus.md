@@ -1,11 +1,11 @@
 ---
-ID: 24287_560352
+ID: 24287_599371
 code: 24287
-cause code: 164475
+cause code: 173444
 title: О международных договорах Республики Казахстан
 requisite: Закон Республики Казахстан от 30 мая 2005 года № 54
-date: 2022-02-14
-link: https://zan.gov.kz/client/#!/doc/24287/rus/14.02.2022
+date: 2022-11-05
+link: https://zan.gov.kz/client/#!/doc/24287/rus/05.11.2022
 ---
 
 
