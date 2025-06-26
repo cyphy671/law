@@ -1,11 +1,11 @@
 ---
-ID: 34392_750883
+ID: 34392_765895
 code: 34392
-cause code: 208202
+cause code: 211701
 title: О статусе столицы Республики Казахстан
 requisite: Закон Республики Казахстан от 21 июля 2007 года № 296
-date: 2025-03-15
-link: https://zan.gov.kz/client/#!/doc/34392/kaz/15.03.2025
+date: 2025-06-26
+link: https://zan.gov.kz/client/#!/doc/34392/kaz/26.06.2025
 ---
 
 
