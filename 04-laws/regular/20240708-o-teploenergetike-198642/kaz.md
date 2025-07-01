@@ -1,11 +1,11 @@
 ---
-ID: 198642_750548
+ID: 198642_769666
 code: 198642
-cause code: 208202
+cause code: 198642
 title: О теплоэнергетике
 requisite: Закон Республики Казахстан от 8 июля 2024 года № 120-VIII ЗРК
-date: 2025-03-15
-link: https://zan.gov.kz/client/#!/doc/198642/kaz/15.03.2025
+date: 2025-07-01
+link: https://zan.gov.kz/client/#!/doc/198642/kaz/01.07.2025
 ---
 
 
